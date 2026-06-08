@@ -1,0 +1,3 @@
+#!/bin/sh
+printf "DF_GIT_NATIVE_B_POST_MERGE_PROOF\npwd=%s\n" "$PWD" > DF_GIT_NATIVE_B_POST_MERGE_PROOF.txt
+exit 0
